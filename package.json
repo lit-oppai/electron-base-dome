@@ -1,4 +1,26 @@
 {
   "name": "electron-base-dome",
-  "packageManager": "yarn@4.2.2"
+  "version": "0.0.0",
+  "description": "Electron Base Dome",
+  "author": "zhanghengxin",
+  "license": "MIT",
+  "packageManager": "yarn@4.2.2",
+  "devDependencies": {
+    "dmg-builder": "24.9.1",
+    "electron": "34.2.0",
+    "electron-builder": "24.9.1"
+  },
+  "scripts": {
+    "start": "electron --inspect=9229 ./src/main.js",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "build": {
+    "appId": "com.example.todo",
+    "productName": "Todo App",
+    "files": [
+      "src/**/*"
+    ]
+  },
+  "main": "src/main.js"
 }
